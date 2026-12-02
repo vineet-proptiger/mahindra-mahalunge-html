@@ -854,8 +854,9 @@ h1, h2, h3, h4, h5, h6 {
 @media (max-width: 639px) {
   /* Main Headings (24px – 36px) */
   #home h1 {
-    font-size: 28px !important;
+    font-size: clamp(20px, 5.7vw, 25px) !important;
     line-height: 1.2 !important;
+    white-space: nowrap !important;
   }
 
   #overview h2,
