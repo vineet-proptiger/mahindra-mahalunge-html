@@ -103,7 +103,7 @@
 .price-bling-anim {
   display: inline-block;
   animation: priceBlinkOnOff 1s infinite;
-  color: #ffffff !important;
+  color: #2B1E08 !important;
   text-shadow: none !important;
   will-change: opacity;
   transform: translateZ(0);

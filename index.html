@@ -358,39 +358,13 @@
          ══════════════════════════════════════════════════════════════════ -->
     <section
       id="home"
-      class="hero-penthouse relative w-full overflow-hidden text-white font-poppins selection:bg-[#DFBA73] selection:text-black"
-      style="
-        background: radial-gradient(
-          ellipse at 75% 20%,
-          #1c1c1c 0%,
-          #0d0d0d 45%,
-          #050505 100%
-        );
-      "
+      class="hero-penthouse relative w-full overflow-hidden text-[#2B1E08] font-poppins selection:bg-[#DFBA73] selection:text-black"
+      style="background: #FAF6EE;"
     >
-      <!-- Ambient Luxury Aurora Glows -->
-      <div
-        class="absolute top-[-100px] right-[-50px] w-[650px] h-[650px] rounded-full pointer-events-none blur-[170px] opacity-25"
-        style="background: radial-gradient(circle, #dfba73 0%, transparent 65%)"
-      ></div>
-      <div
-        class="absolute bottom-10 left-[-80px] w-[550px] h-[550px] rounded-full pointer-events-none blur-[180px] opacity-20"
-        style="
-          background: radial-gradient(
-            circle,
-            rgba(255, 255, 255, 0.3) 0%,
-            transparent 70%
-          );
-        "
-      ></div>
-      <div
-        class="absolute top-1/2 left-1/3 w-[450px] h-[450px] rounded-full pointer-events-none blur-[190px] opacity-15"
-        style="background: radial-gradient(circle, #4dade2 0%, transparent 70%)"
-      ></div>
 
       <!-- Kinetic Architectural Contour Lines -->
       <div
-        class="absolute inset-0 opacity-20 pointer-events-none overflow-hidden"
+        class="absolute inset-0 opacity-25 pointer-events-none overflow-hidden"
       >
         <svg
           class="w-full h-full"
@@ -400,15 +374,15 @@
         >
           <path
             d="M-100,540 C340,300 640,700 1040,400 C1340,200 1470,500 1600,360"
-            stroke="#DFBA73"
+            stroke="#C9A96E"
             stroke-width="1.2"
             stroke-dasharray="6 6"
           />
           <path
             d="M-100,610 C380,350 680,750 1080,450 C1380,250 1500,550 1600,410"
-            stroke="rgba(255, 255, 255, 0.4)"
+            stroke="rgba(182, 138, 62, 0.35)"
             stroke-width="1.5"
-            opacity="0.6"
+            opacity="0.7"
           />
         </svg>
       </div>
@@ -428,12 +402,14 @@
               class="flex items-center gap-2 sm:gap-2.5 mt-0 mb-1.5 sm:mb-3 flex-wrap"
             >
               <div
-                class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.06] backdrop-blur-xl border border-[#DFBA73]/35 shadow-lg"
+                class="inline-flex items-center gap-2.5 pl-1.5 pr-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur-xl border border-[#D5C2A8] shadow-sm"
               >
-                <i class="fa-solid fa-building text-[#DFBA73] text-[11px]"></i>
+                <span class="w-6 h-6 rounded-full bg-[#2B1E08] flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-building text-[#DFBA73] text-[10px]"></i>
+                </span>
                 <span
                   data-config="DEVELOPER_NAME"
-                  class="text-[10.5px] sm:text-xs font-bold tracking-[1.8px] uppercase text-[#F3E8D0]"
+                  class="text-[10.5px] sm:text-xs font-bold tracking-[1.8px] uppercase text-[#3A2A0E]"
                   >Mahindra Lifespaces</span
                 >
               </div>
@@ -442,18 +418,20 @@
             <!-- Grand Typographic Headline -->
             <h1
               data-config="PROJECT_NAME"
-              class="font-bold tracking-tight leading-tight text-[20px] xs:text-[29px] sm:text-[35px] md:text-[32px] lg:text-[32px] xl:text-[36px] m-0 text-white"
+              class="font-bold tracking-tight leading-tight text-[20px] xs:text-[29px] sm:text-[35px] md:text-[32px] lg:text-[32px] xl:text-[36px] m-0 text-[#2B1E08]"
             ></h1>
 
             <!-- Location & Corridor -->
             <div
-              class="flex flex-wrap items-center gap-2 sm:gap-3 mt-3 text-xs sm:text-[13.5px] text-neutral-300 font-medium"
+              class="flex flex-wrap items-center gap-2 sm:gap-3 mt-3 text-xs sm:text-[13.5px] text-[#5C4D3C] font-medium"
             >
-              <span class="inline-flex items-center gap-1.5 text-[#DFBA73]">
-                <i class="fa-solid fa-location-dot text-[12px]"></i>
+              <span class="inline-flex items-center gap-2 text-[#9E7227]">
+                <span class="w-6 h-6 rounded-full bg-[#2B1E08] flex items-center justify-center shrink-0 shadow-2xs">
+                  <i class="fa-solid fa-location-dot text-[#DFBA73] text-[11px]"></i>
+                </span>
                 <strong
                   data-config="PROJECT_LOCATION"
-                  class="text-white font-semibold"
+                  class="text-[#3A2A0E] font-semibold"
                 ></strong>
               </span>
             </div>
@@ -472,6 +450,7 @@
             <div
               id="penthouse-stage"
               class="penthouse-viewport relative w-full max-w-[560px] lg:max-w-[570px] h-[340px] xs:h-[390px] sm:h-[460px] lg:h-[580px] xl:h-[600px] mx-auto overflow-hidden select-none cursor-grab active:cursor-grabbing group"
+              style="box-shadow: none; border: 1px solid #D5C2A8; border-radius: 14px;"
             >
               <div
                 id="hero-slider-track"
@@ -500,16 +479,6 @@
                 </div>
               </div>
 
-              <!-- Top Vignette Scrim -->
-              <div
-                class="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-black/65 via-black/25 to-transparent pointer-events-none z-10"
-              ></div>
-
-              <!-- Bottom Vignette Scrim -->
-              <div
-                class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/70 via-black/20 to-transparent pointer-events-none z-10"
-              ></div>
-
               <div
                 class="absolute bottom-4 inset-x-0 z-20 flex items-center justify-center gap-2 pointer-events-none"
               >
@@ -530,25 +499,26 @@
             class="w-full lg:col-span-6 lg:col-start-1 lg:row-start-2 lg:mt-4"
           >
             <div
-              class="glass-luxury-card p-4 sm:p-5 rounded-2xl w-full relative overflow-hidden transition-all duration-300"
+              class="p-4 sm:p-5 rounded-2xl w-full relative overflow-hidden transition-all duration-300 border border-[#D5C2A8] shadow-[0_14px_34px_rgba(58,42,14,0.08)]"
+              style="background: rgba(255, 253, 248, 0.9); backdrop-filter: blur(18px);"
             >
               <div
-                class="absolute top-0 right-0 w-36 h-36 bg-[#DFBA73]/15 rounded-full blur-2xl pointer-events-none"
+                class="absolute top-0 right-0 w-36 h-36 bg-[#DFBA73]/20 rounded-full blur-2xl pointer-events-none"
               ></div>
 
               <!-- Status Badge -->
               <div class="mb-3">
                 <span
-                  class="inline-flex items-center gap-2 text-[11px] sm:text-xs font-bold uppercase tracking-wider text-[#DFBA73] bg-[#DFBA73]/15 px-3.5 py-1.5 rounded-full border border-[#DFBA73]/30 shadow-xs whitespace-nowrap"
+                  class="inline-flex items-center gap-2 text-[11px] sm:text-xs font-bold uppercase tracking-wider text-[#9E7227] bg-[#FAF2E2] px-3.5 py-1.5 rounded-full border border-[#D5C2A8] shadow-xs whitespace-nowrap"
                 >
                   <span
-                    class="w-2 h-2 rounded-full bg-[#DFBA73] animate-pulse"
+                    class="w-2 h-2 rounded-full bg-[#B68A3E] animate-pulse"
                   ></span>
                   <span
                     ><span class="hero-status-label">STATUS:</span>
                     <strong
                       data-config="PROJECT_STATUS"
-                      class="text-white font-extrabold tracking-normal"
+                      class="text-[#3A2A0E] font-extrabold tracking-normal"
                     ></strong
                   ></span>
                 </span>
@@ -557,16 +527,17 @@
               <!-- Price Starts At -->
               <div class="flex flex-wrap items-baseline gap-2.5 sm:gap-3">
                 <span
-                  class="hero-price-label text-xs sm:text-[13px] uppercase tracking-wider text-neutral-300 font-medium"
+                  class="hero-price-label text-xs sm:text-[13px] uppercase tracking-wider text-[#7A6A56] font-semibold"
                   >PRICE STARTS AT</span
                 >
                 <div class="inline-flex items-baseline gap-1.5 leading-none">
                   <strong
                     data-config="PROJECT_PRICE"
-                    class="text-[28px] xs:text-[34px] sm:text-[38px] font-black tracking-tight leading-none text-white price-bling-anim"
+                    class="text-[28px] xs:text-[34px] sm:text-[38px] font-black tracking-tight leading-none text-[#2B1E08] price-bling-anim"
+                    style="color: #2B1E08;"
                   ></strong>
                   <span
-                    class="text-xs sm:text-[13.5px] uppercase tracking-wider text-neutral-300 font-semibold"
+                    class="text-xs sm:text-[13.5px] uppercase tracking-wider text-[#7A6A56] font-semibold"
                     >Onwards</span
                   >
                 </div>
@@ -574,15 +545,15 @@
 
               <!-- Typology -->
               <div
-                class="mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center gap-2 text-xs sm:text-[13.5px] text-neutral-300 font-medium"
+                class="mt-3 pt-3 border-t border-[#E6DAC8] flex flex-wrap items-center gap-2 text-xs sm:text-[13.5px] text-[#5C4D3C] font-medium"
               >
                 <span
-                  class="hero-config-label text-[#DFBA73] font-bold uppercase text-[11px] sm:text-xs tracking-wider"
+                  class="hero-config-label text-[#9E7227] font-bold uppercase text-[11px] sm:text-xs tracking-wider"
                   >CONFIGURATION:</span
                 >
                 <span
                   data-config="PROJECT_CONFIG"
-                  class="text-white font-semibold"
+                  class="text-[#2B1E08] font-semibold"
                 ></span>
               </div>
             </div>
@@ -599,10 +570,10 @@
               <button
                 type="button"
                 onclick="openLeadModal('SCHEDULE SITE VISIT')"
-                class="gold-metallic-btn py-3.5 px-5 rounded-xl text-xs sm:text-[13.5px] font-black text-black flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap active:scale-95"
+                class="gold-metallic-btn py-3.5 px-5 rounded-xl text-xs sm:text-[13.5px] font-black text-[#1F1606] flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap active:scale-95"
               >
                 <i
-                  class="fa-solid fa-calendar-check text-[12px] text-black"
+                  class="fa-solid fa-calendar-check text-[12px] text-[#1F1606]"
                 ></i>
                 <span>Schedule Site Visit</span>
               </button>
@@ -610,7 +581,7 @@
               <button
                 type="button"
                 onclick="openLeadModal('Book Now')"
-                class="py-3.5 px-5 rounded-xl text-xs sm:text-[13.5px] font-bold text-white bg-white/[0.08] hover:bg-white/[0.18] border border-white/20 hover:border-[#DFBA73]/70 shadow-md hover:-translate-y-0.5 active:scale-95 transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap backdrop-blur-md"
+                class="py-3.5 px-5 rounded-xl text-xs sm:text-[13.5px] font-bold text-white bg-[#2B1E08] hover:bg-[#3E2C0E] border border-[#2B1E08] shadow-md hover:-translate-y-0.5 active:scale-95 transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap"
               >
                 <i
                   class="fa-solid fa-file-arrow-down text-[12px] text-[#DFBA73]"
@@ -621,105 +592,100 @@
 
             <!-- VIP Direct Hotline -->
             <div
-              class="mt-3 flex flex-wrap sm:flex-nowrap items-center justify-between gap-x-2.5 gap-y-1 w-full text-[11.5px] sm:text-xs text-neutral-300 px-1"
+              class="mt-3 flex flex-wrap sm:flex-nowrap items-center justify-between gap-x-2.5 gap-y-1 w-full text-[11.5px] sm:text-xs text-[#5C4D3C] px-1"
             >
               <a
                 href="#"
-                class="call-link inline-flex items-center gap-1.5 sm:gap-2 hover:text-white transition-colors"
+                class="call-link inline-flex items-center gap-1.5 sm:gap-2 hover:text-[#2B1E08] transition-colors"
               >
                 <span
-                  class="w-2 h-2 rounded-full bg-white animate-ping shrink-0"
+                  class="w-2 h-2 rounded-full bg-[#B68A3E] animate-ping shrink-0"
                 ></span>
-                <i class="fa-solid fa-headset text-[#DFBA73] shrink-0"></i>
+                <i class="fa-solid fa-headset text-[#9E7227] shrink-0"></i>
                 <span
                   ><span class="hero-hotline-label"
                     >Call Us For More Info:</span
                   >
                   <strong
                     data-config="CALL_DISPLAY"
-                    class="dynamic-call-display text-white font-bold whitespace-nowrap"
+                    class="dynamic-call-display text-[#2B1E08] font-bold whitespace-nowrap"
                   ></strong
                 ></span>
               </a>
               <span
-                class="hero-hotline-note text-neutral-400 font-medium text-[11px] sm:text-xs whitespace-nowrap pl-[30px] sm:pl-0"
+                class="hero-hotline-note text-[#7A6A56] font-medium text-[11px] sm:text-xs whitespace-nowrap pl-[30px] sm:pl-0"
                 >Submit EOI for Priority Allotment</span
               >
             </div>
 
             <!-- Key Highlights Matrix -->
             <div
-              class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3.5 mt-4 pt-3.5 border-t border-white/10 w-full"
+              class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3.5 mt-4 pt-3.5 border-t border-[#D5C2A8]/70 w-full"
             >
               <div
-                class="w-full px-3.5 py-3 bg-[#141414]/90 border-b border-white/40 hover:border-[#DFBA73] text-left text-xs sm:text-[13px] font-medium text-white transition-all duration-300 flex items-center gap-2.5 sm:gap-3 group shadow-sm"
+                class="w-full px-3.5 py-3 bg-white/85 hover:bg-white rounded-xl border border-[#D5C2A8] hover:border-[#B68A3E] text-left text-xs sm:text-[13px] font-medium text-[#2B1E08] transition-all duration-300 flex items-center gap-2.5 sm:gap-3 group shadow-xs"
               >
                 <span
-                  class="w-6 h-6 rounded-full bg-[#DFBA73] flex items-center justify-center shrink-0"
-                  ><i class="fa-solid fa-check text-black text-[11px]"></i
+                  class="w-9 h-9 rounded-xl bg-[#FAF2E2] border border-[#D5C2A8] group-hover:bg-[#DFBA73] group-hover:border-[#B68A3E] flex items-center justify-center shrink-0 transition-all duration-300 shadow-2xs"
+                  ><i class="fa-solid fa-award text-[#9E7227] group-hover:text-[#1F1606] text-sm transition-colors"></i
                 ></span>
                 <div class="flex flex-col text-left">
                   <span
-                    class="font-bold text-white text-xs sm:text-[13px] tracking-tight group-hover:text-[#DFBA73] transition-colors"
-                    >Spot-Booking &amp; Early Buy Offers</span
+                    class="font-bold text-[#2B1E08] text-xs sm:text-[13px] tracking-tight group-hover:text-[#9E7227] transition-colors"
+                    >Instant Benefits On Spot-Booking</span
                   >
-                  <span class="text-neutral-300 text-[11px] sm:text-xs"
-                    >Flexipay for first 100 customers in
-                    <span data-config="CITY_DISPLAY"></span>.</span
+                  <span class="text-[#5C4D3C] text-[11px] sm:text-xs"
+                    >Exclusive launch privileges &amp; priority allotment.</span
                   >
                 </div>
               </div>
               <div
-                class="w-full px-3.5 py-3 bg-[#141414]/90 border-b border-white/40 hover:border-[#DFBA73] text-left text-xs sm:text-[13px] font-medium text-white transition-all duration-300 flex items-center gap-2.5 sm:gap-3 group shadow-sm"
+                class="w-full px-3.5 py-3 bg-white/85 hover:bg-white rounded-xl border border-[#D5C2A8] hover:border-[#B68A3E] text-left text-xs sm:text-[13px] font-medium text-[#2B1E08] transition-all duration-300 flex items-center gap-2.5 sm:gap-3 group shadow-xs"
               >
                 <span
-                  class="w-6 h-6 rounded-full bg-[#DFBA73] flex items-center justify-center shrink-0"
-                  ><i class="fa-solid fa-check text-black text-[11px]"></i
+                  class="w-9 h-9 rounded-xl bg-[#FAF2E2] border border-[#D5C2A8] group-hover:bg-[#DFBA73] group-hover:border-[#B68A3E] flex items-center justify-center shrink-0 transition-all duration-300 shadow-2xs"
+                  ><i class="fa-solid fa-tags text-[#9E7227] group-hover:text-[#1F1606] text-sm transition-colors"></i
                 ></span>
                 <div class="flex flex-col text-left">
                   <span
-                    class="font-bold text-white text-xs sm:text-[13px] tracking-tight group-hover:text-[#DFBA73] transition-colors"
-                    ><span data-config="PROJECT_LAND_AREA"></span> Riverfront
-                    Estate</span
+                    class="font-bold text-[#2B1E08] text-xs sm:text-[13px] tracking-tight group-hover:text-[#9E7227] transition-colors"
+                    >Save Big On Early Buy Discounts</span
                   >
-                  <span class="text-neutral-300 text-[11px] sm:text-xs"
-                    >Mesmerising Mula River &amp; lush green views.</span
+                  <span class="text-[#5C4D3C] text-[11px] sm:text-xs"
+                    >Special launch pricing &amp; limited-period savings.</span
                   >
                 </div>
               </div>
               <div
-                class="w-full px-3.5 py-3 bg-[#141414]/90 border-b border-white/40 hover:border-[#DFBA73] text-left text-xs sm:text-[13px] font-medium text-white transition-all duration-300 flex items-center gap-2.5 sm:gap-3 group shadow-sm"
+                class="w-full px-3.5 py-3 bg-white/85 hover:bg-white rounded-xl border border-[#D5C2A8] hover:border-[#B68A3E] text-left text-xs sm:text-[13px] font-medium text-[#2B1E08] transition-all duration-300 flex items-center gap-2.5 sm:gap-3 group shadow-xs"
               >
                 <span
-                  class="w-6 h-6 rounded-full bg-[#DFBA73] flex items-center justify-center shrink-0"
-                  ><i class="fa-solid fa-check text-black text-[11px]"></i
+                  class="w-9 h-9 rounded-xl bg-[#FAF2E2] border border-[#D5C2A8] group-hover:bg-[#DFBA73] group-hover:border-[#B68A3E] flex items-center justify-center shrink-0 transition-all duration-300 shadow-2xs"
+                  ><i class="fa-solid fa-wallet text-[#9E7227] group-hover:text-[#1F1606] text-sm transition-colors"></i
                 ></span>
                 <div class="flex flex-col text-left">
                   <span
-                    class="font-bold text-white text-xs sm:text-[13px] tracking-tight group-hover:text-[#DFBA73] transition-colors"
-                    ><span data-config="UNIT_1_SIZE"></span> –
-                    <span data-config="UNIT_3_SIZE"></span
-                  ></span>
-                  <span class="text-neutral-300 text-[11px] sm:text-xs"
-                    >Spacious
-                    <span data-config="PROJECT_CONFIG_LOWER"></span> carpet area
-                    options.</span
+                    class="font-bold text-[#2B1E08] text-xs sm:text-[13px] tracking-tight group-hover:text-[#9E7227] transition-colors"
+                    >Flexipay For First 100 Customers</span
+                  >
+                  <span class="text-[#5C4D3C] text-[11px] sm:text-xs"
+                    >Convenient &amp; flexible payment plans available.</span
                   >
                 </div>
               </div>
               <div
-                class="w-full px-3.5 py-3 bg-[#141414]/90 border-b border-white/40 hover:border-[#DFBA73] text-left text-xs sm:text-[13px] font-medium text-white transition-all duration-300 flex items-center gap-2.5 sm:gap-3 group shadow-sm"
+                class="w-full px-3.5 py-3 bg-white/85 hover:bg-white rounded-xl border border-[#D5C2A8] hover:border-[#B68A3E] text-left text-xs sm:text-[13px] font-medium text-[#2B1E08] transition-all duration-300 flex items-center gap-2.5 sm:gap-3 group shadow-xs"
               >
                 <span
-                  class="w-6 h-6 rounded-full bg-[#DFBA73] flex items-center justify-center shrink-0"
-                  ><i class="fa-solid fa-check text-black text-[11px]"></i
+                  class="w-9 h-9 rounded-xl bg-[#FAF2E2] border border-[#D5C2A8] group-hover:bg-[#DFBA73] group-hover:border-[#B68A3E] flex items-center justify-center shrink-0 transition-all duration-300 shadow-2xs"
+                  ><i class="fa-solid fa-map-location-dot text-[#9E7227] group-hover:text-[#1F1606] text-sm transition-colors"></i
                 ></span>
                 <div class="flex flex-col text-left">
                   <span
                     data-config="PROJECT_LOCATION"
-                    class="font-bold text-white text-xs sm:text-[13px] tracking-tight group-hover:text-[#DFBA73] transition-colors"
+                    class="font-bold text-[#2B1E08] text-xs sm:text-[13px] tracking-tight group-hover:text-[#9E7227] transition-colors"
                   ></span>
-                  <span class="text-neutral-300 text-[11px] sm:text-xs"
+                  <span class="text-[#5C4D3C] text-[11px] sm:text-xs"
                     >2 mins from Metro &amp; 15 mins to Hinjewadi IT Park.</span
                   >
                 </div>
@@ -775,104 +741,132 @@
 
         <!-- Main Content Grid -->
         <div
-          class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start"
+          class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch"
         >
           <!-- Left: Architectural Visual -->
           <div
-            class="lg:col-span-5 relative flex justify-end items-center"
+            class="lg:col-span-5 relative flex justify-center lg:justify-end"
             data-aos="fade-right"
           >
             <div
-              class="relative w-full max-w-[460px] rounded-3xl overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.12)] border-4 border-white group"
+              class="relative w-full max-w-[480px] lg:h-full min-h-[340px] rounded-2xl overflow-hidden shadow-[0_18px_45px_rgba(58,42,14,0.10)] border border-[#D5C2A8] bg-[#FAF6EE] group"
             >
               <img
                 src="images/about/about.webp"
                 data-config-src="about"
                 alt="Mahindra Rivenza Mahalunge Overview"
                 data-config-alt="about"
-                class="w-full h-auto block transition-transform duration-700 ease-out group-hover:scale-105"
+                class="w-full h-full object-cover object-center block transition-transform duration-700 ease-out group-hover:scale-105"
               />
+              <div
+                class="absolute bottom-4 left-4 right-4 sm:right-auto inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/90 backdrop-blur-md border border-[#D5C2A8] shadow-sm"
+              >
+                <span class="w-2 h-2 rounded-full bg-[#B68A3E] shrink-0"></span>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-[#3A2A0E]">
+                  Mula Riverfront • <span data-config="PROJECT_LOCATION">Baner NX, Pune</span>
+                </span>
+              </div>
             </div>
           </div>
 
           <!-- Right: Editorial Narrative -->
           <div
-            class="lg:col-span-7 flex flex-col justify-start"
+            class="lg:col-span-7 flex flex-col justify-between"
             data-aos="fade-left"
           >
-            <div
-              class="text-neutral-600 text-sm sm:text-[15px] leading-relaxed mb-6"
-            >
-              <div>
-                <p class="m-0 text-justify sm:text-left">
-                  Nestled on <span data-config="PROJECT_LOCATION"></span>,
-                  <span data-config="PROJECT_NAME"></span> by
-                  <span data-config="DEVELOPER_NAME"></span> is an architectural
-                  masterpiece set within a sprawling
-                  <span data-config="PROJECT_LAND_AREA"></span> township
-                  development.
+            <div>
+              <!-- Editorial Sub-Heading -->
+              <div class="mb-4">
+                <h3 class="text-[17px] sm:text-[20px] font-bold text-[#2B1E08] tracking-tight m-0">
+                  Welcome to <span data-config="PROJECT_NAME">Mahindra Rivenza Mahalunge</span>
+                </h3>
+                <p class="text-xs sm:text-[13px] font-semibold uppercase tracking-[1.5px] text-[#9E7227] mt-1 mb-0">
+                  Luxury Residential Project in <span data-config="PROJECT_LOCATION">Baner NX, Pune</span>
                 </p>
-                <p class="m-0 text-justify sm:text-left">
-                  Enveloped by lush greenery and serene surroundings,
-                  <span data-config="PROJECT_NAME"></span> offers a harmonious
-                  blend of modern architecture, world-class amenities, and
-                  convenient connectivity, making it the perfect place to call
-                  home.
-                </p>
-                <p class="m-0 text-justify sm:text-left">
-                  Step into your personal sanctuary within
-                  <span data-config="PROJECT_NAME"></span>. Each residence
-                  boasts meticulous design and attention to detail, offering
-                  spacious layouts, abundant natural light, and breathtaking
-                  views of the surrounding landscapes. The interiors exude
-                  elegance, with premium finishes and modern fixtures, providing
-                  the perfect blend of comfort and sophistication.
-                </p>
-                <p class="m-0 text-justify sm:text-left">
-                  Featuring <span data-config="PROJECT_TOWERS"></span> rising
-                  <span data-config="PROJECT_STOREY"></span> with
-                  <span data-config="PROJECT_GREENS"></span>,
-                  <span data-config="PROJECT_NAME"></span> offers thoughtfully
-                  planned <span data-config="PROJECT_CONFIG_LOWER"></span> with
-                  carpet areas ranging from
-                  <span data-config="UNIT_1_SIZE"></span> to
-                  <span data-config="UNIT_3_SIZE"></span>
-                </p>
+                <div class="w-12 h-[2px] bg-[#DFBA73] mt-3 rounded-full"></div>
+              </div>
+
+              <div
+                class="text-neutral-600 text-sm sm:text-[15px] leading-relaxed mb-6 border-l-2 border-[#D5C2A8] pl-4 sm:pl-5"
+              >
+                <div class="space-y-3.5">
+                  <p class="m-0 text-justify sm:text-left">
+                    <span data-config="DEVELOPER_NAME">Mahindra Lifespaces</span>
+                    is launching an ambitious residential project called
+                    <span data-config="PROJECT_NAME"
+                      >Mahindra Rivenza Mahalunge</span
+                    >
+                    in <span data-config="PROJECT_LOCATION">Baner NX, Pune</span>.
+                    This majestic estate of
+                    <span data-config="PROJECT_TOWERS">12 towers</span> will
+                    feature spacious 2 BHK, 3 BHK, and 4 BHK residences along with
+                    a thoughtfully curated set of elite amenities. These homes
+                    will offer a mesmerising view of lush verdant neighbourhood
+                    and the Mula River. And amenities like a clubhouse, gymnasium,
+                    swimming pool, jogging track, landscaped garden, yoga zone,
+                    kids' play area, indoor games area, multipurpose court, and
+                    amphitheatre will make this enclave a heaven for everyone.
+                  </p>
+                  <p class="m-0 text-justify sm:text-left">
+                    Spread across a sprawling
+                    <span data-config="PROJECT_LAND_AREA">14 Acres</span> land
+                    parcel with towers rising
+                    <span data-config="PROJECT_STOREY">G+M+3P+30 Floors</span>,
+                    every residence is thoughtfully planned with carpet areas
+                    ranging from
+                    <span data-config="UNIT_1_SIZE">700 - 840 Sq.Ft.</span> to
+                    <span data-config="UNIT_3_SIZE">1,635 Sq.Ft.</span>, abundant
+                    natural ventilation, and refined contemporary interiors.
+                  </p>
+                  <p class="m-0 text-justify sm:text-left">
+                    Strategically positioned in
+                    <span data-config="PROJECT_LOCATION">Baner NX, Pune</span>,
+                    the address ensures seamless connectivity to Hinjewadi IT
+                    Park, Mumbai–Bangalore Highway, Pune–Paud Road, the upcoming
+                    Metro Station, and premier institutions like Delhi Public
+                    School right opposite the estate.
+                  </p>
+                </div>
               </div>
             </div>
 
-            <!-- Features Badges Grid -->
+            <!-- Info Box (Curved Corners) -->
             <div
-              class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6 p-4 rounded-2xl bg-white border border-neutral-200/80 shadow-xs divide-y sm:divide-y-0 sm:divide-x divide-neutral-200"
+              class="block mt-2 mb-0"
+              data-aos="fade-up"
+              data-aos-delay="100"
+              style="position: relative; border: 1px solid #D5C2A8; overflow: hidden;"
             >
-              <div class="pb-2 sm:pb-0 sm:pr-3 text-left">
-                <span
-                  data-config="PROJECT_TOWERS"
-                  class="text-base sm:text-lg font-black text-[#111827] block"
-                ></span>
-                <span class="text-xs text-neutral-600 font-medium block mt-0.5"
-                  >Iconic residential towers in a
-                  <span data-config="PROJECT_LAND_AREA"></span> township.</span
-                >
-              </div>
-              <div class="py-2 sm:py-0 sm:px-3 text-left">
-                <span
-                  data-config="PROJECT_STOREY"
-                  class="text-base sm:text-lg font-black text-[#111827] block"
-                ></span>
-                <span class="text-xs text-neutral-600 font-medium block mt-0.5"
-                  >Elevated residences with serene green views.</span
-                >
-              </div>
-              <div class="pt-2 sm:pt-0 sm:pl-3 text-left">
-                <span
-                  data-config="PROJECT_GREENS"
-                  class="text-base sm:text-lg font-black text-[#111827] block"
-                ></span>
-                <span class="text-xs text-neutral-600 font-medium block mt-0.5"
-                  >Crafted by <span data-config="DEVELOPER_NAME"></span> for
-                  modern luxury living.</span
-                >
+              <span style="position: absolute; top: -1px; left: -1px; border-right: 1px solid #D5C2A8; border-bottom: 1px solid #D5C2A8; border-bottom-right-radius: 18px; width: 22px; height: 22px; background: #fff; display: block; z-index: 10;"></span>
+              <span style="position: absolute; top: -1px; right: -1px; border-left: 1px solid #D5C2A8; border-bottom: 1px solid #D5C2A8; border-bottom-left-radius: 18px; width: 22px; height: 22px; background: #fff; display: block; z-index: 10;"></span>
+              <span style="position: absolute; bottom: -1px; left: -1px; border-right: 1px solid #D5C2A8; border-top: 1px solid #D5C2A8; border-top-right-radius: 18px; width: 22px; height: 22px; background: #fff; display: block; z-index: 10;"></span>
+              <span style="position: absolute; bottom: -1px; right: -1px; border-left: 1px solid #D5C2A8; border-top: 1px solid #D5C2A8; border-top-left-radius: 18px; width: 22px; height: 22px; background: #fff; display: block; z-index: 10;"></span>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-[1px]" style="background: #D5C2A8;">
+                <div class="flex flex-col justify-center" style="background: #FFFDF2; padding: 18px 16px; text-align: left;">
+                  <p style="font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 600; color: #9E8B75; letter-spacing: 0.06em; text-transform: uppercase; margin: 0 0 6px;">
+                    Land Parcel
+                  </p>
+                  <p data-config="PROJECT_LAND_AREA" style="font-family: 'Montserrat', sans-serif; font-size: 13.5px; font-weight: 700; color: #3A2A0E; letter-spacing: 0.04em; text-transform: uppercase; margin: 0;">
+                    14 Acres
+                  </p>
+                </div>
+                <div class="flex flex-col justify-center" style="background: #FDF8F6; padding: 18px 16px; text-align: left;">
+                  <p style="font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 600; color: #9E8B75; letter-spacing: 0.06em; text-transform: uppercase; margin: 0 0 6px;">
+                    Floors
+                  </p>
+                  <p data-config="PROJECT_STOREY" style="font-family: 'Montserrat', sans-serif; font-size: 13.5px; font-weight: 700; color: #3A2A0E; letter-spacing: 0.04em; text-transform: uppercase; margin: 0;">
+                    G+M+3P+30 Floors
+                  </p>
+                </div>
+                <div class="flex flex-col justify-center" style="background: #F4FAF4; padding: 18px 16px; text-align: left;">
+                  <p style="font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 600; color: #9E8B75; letter-spacing: 0.06em; text-transform: uppercase; margin: 0 0 6px;">
+                    Possession
+                  </p>
+                  <p style="font-family: 'Montserrat', sans-serif; font-size: 13.5px; font-weight: 700; color: #3A2A0E; letter-spacing: 0.04em; text-transform: uppercase; margin: 0;">
+                    March 2031
+                  </p>
+                </div>
               </div>
             </div>
           </div>
@@ -988,15 +982,14 @@
                     <h4
                       class="text-[#111827] font-semibold text-[15px] sm:text-[17px] leading-snug tracking-tight group-hover:text-[#b48327] transition-colors m-0"
                     >
-                      <span data-config="PROJECT_LAND_AREA"></span> Township
-                      Development
+                      Expansive <span data-config="PROJECT_LAND_AREA">14 Acres</span>
                     </h4>
                     <p
                       class="text-neutral-600 text-xs sm:text-[13px] font-normal mt-1 leading-relaxed m-0"
                     >
-                      Set within a sprawling
-                      <span data-config="PROJECT_LAND_AREA"></span> township
-                      development at <span data-config="PROJECT_LOCATION"></span>.
+                      A majestic estate spread across
+                      <span data-config="PROJECT_LAND_AREA">14 Acres</span> of
+                      prime land offering a lush verdant neighbourhood.
                     </p>
                   </div>
                 </div>
@@ -1042,15 +1035,13 @@
                     <h4
                       class="text-[#111827] font-semibold text-[15px] sm:text-[17px] leading-snug tracking-tight group-hover:text-[#b48327] transition-colors m-0"
                     >
-                      <span data-config="PROJECT_TOWERS"></span> &amp;
-                      <span data-config="PROJECT_STOREY"></span>
+                      Scenic River Views
                     </h4>
                     <p
                       class="text-neutral-600 text-xs sm:text-[13px] font-normal mt-1 leading-relaxed m-0"
                     >
-                      An architectural masterpiece enveloped by lush greenery
-                      and serene surroundings with
-                      <span data-config="PROJECT_GREENS"></span>.
+                      Mesmerising views of the Mula River ensuring a serene and
+                      tranquil living experience.
                     </p>
                   </div>
                 </div>
@@ -1097,14 +1088,16 @@
                     <h4
                       class="text-[#111827] font-semibold text-[15px] sm:text-[17px] leading-snug tracking-tight group-hover:text-[#b48327] transition-colors m-0"
                     >
-                      <span data-config="PROJECT_CONFIG"></span>
+                      Luxury 2, 3 &amp; 4 BHK
                     </h4>
                     <p
                       class="text-neutral-600 text-xs sm:text-[13px] font-normal mt-1 leading-relaxed m-0"
                     >
-                      Spacious
-                      <span data-config="PROJECT_CONFIG_LOWER"></span> crafted
-                      for modern architecture and elevated living.
+                      Spacious and meticulously designed
+                      <span data-config="PROJECT_CONFIG_LOWER">luxury residences</span>
+                      spread across majestic
+                      <span data-config="PROJECT_STOREY">G+M+3P+30 Floors</span>
+                      towers.
                     </p>
                   </div>
                 </div>
@@ -1159,13 +1152,13 @@
                     <h4
                       class="text-[#111827] font-semibold text-[15px] sm:text-[17px] leading-snug tracking-tight group-hover:text-[#b48327] transition-colors m-0"
                     >
-                      Spacious Layouts &amp; Natural Light
+                      Elite Amenities
                     </h4>
                     <p
                       class="text-neutral-600 text-xs sm:text-[13px] font-normal mt-1 leading-relaxed m-0"
                     >
-                      Meticulously designed residences with premium finishes,
-                      modern fixtures, and breathtaking landscape views.
+                      Thoughtfully curated amenities including a clubhouse,
+                      swimming pool, gymnasium, and amphitheatre.
                     </p>
                   </div>
                 </div>
@@ -1211,13 +1204,13 @@
                     <h4
                       class="text-[#111827] font-semibold text-[15px] sm:text-[17px] leading-snug tracking-tight group-hover:text-[#b48327] transition-colors m-0"
                     >
-                      Lush Greenery &amp; Serene Living
+                      Holistic Wellness
                     </h4>
                     <p
                       class="text-neutral-600 text-xs sm:text-[13px] font-normal mt-1 leading-relaxed m-0"
                     >
-                      Expansive landscaped greens and tranquil open spaces
-                      crafted for peaceful, elevated urban living.
+                      Dedicated zones for wellness including a yoga area,
+                      jogging tracks, and beautifully landscaped gardens.
                     </p>
                   </div>
                 </div>
@@ -1264,14 +1257,15 @@
                     <h4
                       class="text-[#111827] font-semibold text-[15px] sm:text-[17px] leading-snug tracking-tight group-hover:text-[#b48327] transition-colors m-0"
                     >
-                      Baner NX &amp; Highway Connectivity
+                      Prime <span data-config="PROJECT_LOCATION">Baner NX, Pune</span> Location
                     </h4>
                     <p
                       class="text-neutral-600 text-xs sm:text-[13px] font-normal mt-1 leading-relaxed m-0"
                     >
-                      Located at <span data-config="PROJECT_LOCATION"></span>,
-                      close to Hinjewadi IT Park, Mumbai–Bangalore Highway &amp;
-                      Delhi Public School.
+                      Strategically located in
+                      <span data-config="PROJECT_LOCATION">Baner NX, Pune</span>
+                      with seamless connectivity to Hinjewadi IT Park and major
+                      highways.
                     </p>
                   </div>
                 </div>
@@ -2140,213 +2134,59 @@
             class="lg:col-span-6 flex flex-col justify-between"
             data-aos="fade-right"
           >
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3">
+            <div style="border: 1px solid #D5C2A8; background: #EAE5DC; width: 100%;">
+              <!-- Table Header -->
               <div
-                class="bg-white rounded-xl p-3 sm:p-3.5 border border-gray-200/80 hover:border-black shadow-[0_2px_10px_rgba(0,0,0,0.02)] hover:shadow-[0_6px_20px_rgba(0,0,0,0.08)] transition-all duration-200 flex flex-col justify-between group"
+                style="
+                  display: grid;
+                  grid-template-columns: 1.2fr 1fr;
+                  background: #000000;
+                  color: #ffffff;
+                  font-family: 'Montserrat', sans-serif;
+                  font-weight: 600;
+                  font-size: 13.5px;
+                  letter-spacing: 0.04em;
+                  text-transform: uppercase;
+                  border-bottom: 1px solid #D5C2A8;
+                "
               >
-                <div class="flex items-center gap-2.5 mb-2">
-                  <span
-                    class="w-7 h-7 rounded-lg bg-gray-50 group-hover:bg-neutral-100 text-gray-500 group-hover:text-black flex items-center justify-center text-xs shrink-0 transition-colors"
-                    ><i class="fa-solid fa-train-subway"></i
-                  ></span>
-                  <h5
-                    class="font-extrabold text-[12.5px] sm:text-[13px] text-gray-800 group-hover:text-black leading-snug m-0 transition-colors"
-                  >
-                    Upcoming Metro Station
-                  </h5>
-                </div>
-                <div
-                  class="pt-2 border-t border-gray-100 flex items-center justify-between"
-                >
-                  <span
-                    class="text-[10px] font-bold uppercase tracking-wider text-gray-400"
-                    >Distance</span
-                  ><span
-                    class="px-2 py-0.5 rounded-md bg-[#f8fafc] group-hover:bg-neutral-100 text-black font-black text-[11px] transition-colors border border-gray-100"
-                    >2 mins</span
-                  >
-                </div>
+                <div style="padding: 12px 16px; border-right: 1px solid #D5C2A8;">LANDMARK</div>
+                <div style="padding: 12px 16px; text-align: center;">TIME / DISTANCE</div>
               </div>
-              <div
-                class="bg-white rounded-xl p-3 sm:p-3.5 border border-gray-200/80 hover:border-black shadow-[0_2px_10px_rgba(0,0,0,0.02)] hover:shadow-[0_6px_20px_rgba(0,0,0,0.08)] transition-all duration-200 flex flex-col justify-between group"
-              >
-                <div class="flex items-center gap-2.5 mb-2">
-                  <span
-                    class="w-7 h-7 rounded-lg bg-gray-50 group-hover:bg-neutral-100 text-gray-500 group-hover:text-black flex items-center justify-center text-xs shrink-0 transition-colors"
-                    ><i class="fa-solid fa-road"></i
-                  ></span>
-                  <h5
-                    class="font-extrabold text-[12.5px] sm:text-[13px] text-gray-800 group-hover:text-black leading-snug m-0 transition-colors"
-                  >
-                    Maan Road
-                  </h5>
+
+              <!-- Landmark Rows -->
+              <div style="overflow: hidden;">
+                <div style="display: grid; grid-template-columns: 1.2fr 1fr; background: #F4EFE6; color: #684C1B; font-family: 'Open Sans', sans-serif; font-size: 13px; font-weight: 600; border-bottom: 1px solid #D5C2A8;">
+                  <div style="padding: 12px 16px; border-right: 1px solid #D5C2A8; display: flex; align-items: center;">Mumbai-Bangalore Highway</div>
+                  <div style="padding: 12px 16px; text-align: center; display: flex; align-items: center; justify-content: center;">15 mins</div>
                 </div>
-                <div
-                  class="pt-2 border-t border-gray-100 flex items-center justify-between"
-                >
-                  <span
-                    class="text-[10px] font-bold uppercase tracking-wider text-gray-400"
-                    >Distance</span
-                  ><span
-                    class="px-2 py-0.5 rounded-md bg-[#f8fafc] group-hover:bg-neutral-100 text-black font-black text-[11px] transition-colors border border-gray-100"
-                    >5 mins</span
-                  >
+                <div style="display: grid; grid-template-columns: 1.2fr 1fr; background: #EAE5DC; color: #684C1B; font-family: 'Open Sans', sans-serif; font-size: 13px; font-weight: 600; border-bottom: 1px solid #D5C2A8;">
+                  <div style="padding: 12px 16px; border-right: 1px solid #D5C2A8; display: flex; align-items: center;">Pune-Paud Road</div>
+                  <div style="padding: 12px 16px; text-align: center; display: flex; align-items: center; justify-content: center;">15 mins</div>
                 </div>
-              </div>
-              <div
-                class="bg-white rounded-xl p-3 sm:p-3.5 border border-gray-200/80 hover:border-black shadow-[0_2px_10px_rgba(0,0,0,0.02)] hover:shadow-[0_6px_20px_rgba(0,0,0,0.08)] transition-all duration-200 flex flex-col justify-between group"
-              >
-                <div class="flex items-center gap-2.5 mb-2">
-                  <span
-                    class="w-7 h-7 rounded-lg bg-gray-50 group-hover:bg-neutral-100 text-gray-500 group-hover:text-black flex items-center justify-center text-xs shrink-0 transition-colors"
-                    ><i class="fa-solid fa-location-dot"></i
-                  ></span>
-                  <h5
-                    class="font-extrabold text-[12.5px] sm:text-[13px] text-gray-800 group-hover:text-black leading-snug m-0 transition-colors"
-                  >
-                    Baner / Balewadi
-                  </h5>
+                <div style="display: grid; grid-template-columns: 1.2fr 1fr; background: #F4EFE6; color: #684C1B; font-family: 'Open Sans', sans-serif; font-size: 13px; font-weight: 600; border-bottom: 1px solid #D5C2A8;">
+                  <div style="padding: 12px 16px; border-right: 1px solid #D5C2A8; display: flex; align-items: center;">Chandani Chowk</div>
+                  <div style="padding: 12px 16px; text-align: center; display: flex; align-items: center; justify-content: center;">30 mins</div>
                 </div>
-                <div
-                  class="pt-2 border-t border-gray-100 flex items-center justify-between"
-                >
-                  <span
-                    class="text-[10px] font-bold uppercase tracking-wider text-gray-400"
-                    >Distance</span
-                  ><span
-                    class="px-2 py-0.5 rounded-md bg-[#f8fafc] group-hover:bg-neutral-100 text-black font-black text-[11px] transition-colors border border-gray-100"
-                    >10 mins</span
-                  >
+                <div style="display: grid; grid-template-columns: 1.2fr 1fr; background: #EAE5DC; color: #684C1B; font-family: 'Open Sans', sans-serif; font-size: 13px; font-weight: 600; border-bottom: 1px solid #D5C2A8;">
+                  <div style="padding: 12px 16px; border-right: 1px solid #D5C2A8; display: flex; align-items: center;">Hinjewadi IT Park</div>
+                  <div style="padding: 12px 16px; text-align: center; display: flex; align-items: center; justify-content: center;">15 mins</div>
                 </div>
-              </div>
-              <div
-                class="bg-white rounded-xl p-3 sm:p-3.5 border border-gray-200/80 hover:border-black shadow-[0_2px_10px_rgba(0,0,0,0.02)] hover:shadow-[0_6px_20px_rgba(0,0,0,0.08)] transition-all duration-200 flex flex-col justify-between group"
-              >
-                <div class="flex items-center gap-2.5 mb-2">
-                  <span
-                    class="w-7 h-7 rounded-lg bg-gray-50 group-hover:bg-neutral-100 text-gray-500 group-hover:text-black flex items-center justify-center text-xs shrink-0 transition-colors"
-                    ><i class="fa-solid fa-graduation-cap"></i
-                  ></span>
-                  <h5
-                    class="font-extrabold text-[12.5px] sm:text-[13px] text-gray-800 group-hover:text-black leading-snug m-0 transition-colors"
-                  >
-                    Delhi Public School
-                  </h5>
+                <div style="display: grid; grid-template-columns: 1.2fr 1fr; background: #F4EFE6; color: #684C1B; font-family: 'Open Sans', sans-serif; font-size: 13px; font-weight: 600; border-bottom: 1px solid #D5C2A8;">
+                  <div style="padding: 12px 16px; border-right: 1px solid #D5C2A8; display: flex; align-items: center;">Upcoming Metro Station</div>
+                  <div style="padding: 12px 16px; text-align: center; display: flex; align-items: center; justify-content: center;">2 mins</div>
                 </div>
-                <div
-                  class="pt-2 border-t border-gray-100 flex items-center justify-between"
-                >
-                  <span
-                    class="text-[10px] font-bold uppercase tracking-wider text-gray-400"
-                    >Distance</span
-                  ><span
-                    class="px-2 py-0.5 rounded-md bg-[#f8fafc] group-hover:bg-neutral-100 text-black font-black text-[11px] transition-colors border border-gray-100"
-                    >Just Opposite</span
-                  >
+                <div style="display: grid; grid-template-columns: 1.2fr 1fr; background: #EAE5DC; color: #684C1B; font-family: 'Open Sans', sans-serif; font-size: 13px; font-weight: 600; border-bottom: 1px solid #D5C2A8;">
+                  <div style="padding: 12px 16px; border-right: 1px solid #D5C2A8; display: flex; align-items: center;">Maan Road</div>
+                  <div style="padding: 12px 16px; text-align: center; display: flex; align-items: center; justify-content: center;">5 mins</div>
                 </div>
-              </div>
-              <div
-                class="bg-white rounded-xl p-3 sm:p-3.5 border border-gray-200/80 hover:border-black shadow-[0_2px_10px_rgba(0,0,0,0.02)] hover:shadow-[0_6px_20px_rgba(0,0,0,0.08)] transition-all duration-200 flex flex-col justify-between group"
-              >
-                <div class="flex items-center gap-2.5 mb-2">
-                  <span
-                    class="w-7 h-7 rounded-lg bg-gray-50 group-hover:bg-neutral-100 text-gray-500 group-hover:text-black flex items-center justify-center text-xs shrink-0 transition-colors"
-                    ><i class="fa-solid fa-briefcase"></i
-                  ></span>
-                  <h5
-                    class="font-extrabold text-[12.5px] sm:text-[13px] text-gray-800 group-hover:text-black leading-snug m-0 transition-colors"
-                  >
-                    Hinjewadi IT Park
-                  </h5>
+                <div style="display: grid; grid-template-columns: 1.2fr 1fr; background: #F4EFE6; color: #684C1B; font-family: 'Open Sans', sans-serif; font-size: 13px; font-weight: 600; border-bottom: 1px solid #D5C2A8;">
+                  <div style="padding: 12px 16px; border-right: 1px solid #D5C2A8; display: flex; align-items: center;">Baner / Balewadi</div>
+                  <div style="padding: 12px 16px; text-align: center; display: flex; align-items: center; justify-content: center;">10 mins</div>
                 </div>
-                <div
-                  class="pt-2 border-t border-gray-100 flex items-center justify-between"
-                >
-                  <span
-                    class="text-[10px] font-bold uppercase tracking-wider text-gray-400"
-                    >Distance</span
-                  ><span
-                    class="px-2 py-0.5 rounded-md bg-[#f8fafc] group-hover:bg-neutral-100 text-black font-black text-[11px] transition-colors border border-gray-100"
-                    >15 mins</span
-                  >
-                </div>
-              </div>
-              <div
-                class="bg-white rounded-xl p-3 sm:p-3.5 border border-gray-200/80 hover:border-black shadow-[0_2px_10px_rgba(0,0,0,0.02)] hover:shadow-[0_6px_20px_rgba(0,0,0,0.08)] transition-all duration-200 flex flex-col justify-between group"
-              >
-                <div class="flex items-center gap-2.5 mb-2">
-                  <span
-                    class="w-7 h-7 rounded-lg bg-gray-50 group-hover:bg-neutral-100 text-gray-500 group-hover:text-black flex items-center justify-center text-xs shrink-0 transition-colors"
-                    ><i class="fa-solid fa-road"></i
-                  ></span>
-                  <h5
-                    class="font-extrabold text-[12.5px] sm:text-[13px] text-gray-800 group-hover:text-black leading-snug m-0 transition-colors"
-                  >
-                    Mumbai-Bangalore Highway
-                  </h5>
-                </div>
-                <div
-                  class="pt-2 border-t border-gray-100 flex items-center justify-between"
-                >
-                  <span
-                    class="text-[10px] font-bold uppercase tracking-wider text-gray-400"
-                    >Distance</span
-                  ><span
-                    class="px-2 py-0.5 rounded-md bg-[#f8fafc] group-hover:bg-neutral-100 text-black font-black text-[11px] transition-colors border border-gray-100"
-                    >15 mins</span
-                  >
-                </div>
-              </div>
-              <div
-                class="bg-white rounded-xl p-3 sm:p-3.5 border border-gray-200/80 hover:border-black shadow-[0_2px_10px_rgba(0,0,0,0.02)] hover:shadow-[0_6px_20px_rgba(0,0,0,0.08)] transition-all duration-200 flex flex-col justify-between group"
-              >
-                <div class="flex items-center gap-2.5 mb-2">
-                  <span
-                    class="w-7 h-7 rounded-lg bg-gray-50 group-hover:bg-neutral-100 text-gray-500 group-hover:text-black flex items-center justify-center text-xs shrink-0 transition-colors"
-                    ><i class="fa-solid fa-route"></i
-                  ></span>
-                  <h5
-                    class="font-extrabold text-[12.5px] sm:text-[13px] text-gray-800 group-hover:text-black leading-snug m-0 transition-colors"
-                  >
-                    Pune-Paud Road
-                  </h5>
-                </div>
-                <div
-                  class="pt-2 border-t border-gray-100 flex items-center justify-between"
-                >
-                  <span
-                    class="text-[10px] font-bold uppercase tracking-wider text-gray-400"
-                    >Distance</span
-                  ><span
-                    class="px-2 py-0.5 rounded-md bg-[#f8fafc] group-hover:bg-neutral-100 text-black font-black text-[11px] transition-colors border border-gray-100"
-                    >15 mins</span
-                  >
-                </div>
-              </div>
-              <div
-                class="bg-white rounded-xl p-3 sm:p-3.5 border border-gray-200/80 hover:border-black shadow-[0_2px_10px_rgba(0,0,0,0.02)] hover:shadow-[0_6px_20px_rgba(0,0,0,0.08)] transition-all duration-200 flex flex-col justify-between group"
-              >
-                <div class="flex items-center gap-2.5 mb-2">
-                  <span
-                    class="w-7 h-7 rounded-lg bg-gray-50 group-hover:bg-neutral-100 text-gray-500 group-hover:text-black flex items-center justify-center text-xs shrink-0 transition-colors"
-                    ><i class="fa-solid fa-compass"></i
-                  ></span>
-                  <h5
-                    class="font-extrabold text-[12.5px] sm:text-[13px] text-gray-800 group-hover:text-black leading-snug m-0 transition-colors"
-                  >
-                    Chandani Chowk
-                  </h5>
-                </div>
-                <div
-                  class="pt-2 border-t border-gray-100 flex items-center justify-between"
-                >
-                  <span
-                    class="text-[10px] font-bold uppercase tracking-wider text-gray-400"
-                    >Distance</span
-                  ><span
-                    class="px-2 py-0.5 rounded-md bg-[#f8fafc] group-hover:bg-neutral-100 text-black font-black text-[11px] transition-colors border border-gray-100"
-                    >30 mins</span
-                  >
+                <div style="display: grid; grid-template-columns: 1.2fr 1fr; background: #EAE5DC; color: #684C1B; font-family: 'Open Sans', sans-serif; font-size: 13px; font-weight: 600;">
+                  <div style="padding: 12px 16px; border-right: 1px solid #D5C2A8; display: flex; align-items: center;">Delhi Public School</div>
+                  <div style="padding: 12px 16px; text-align: center; display: flex; align-items: center; justify-content: center;">Just Opposite</div>
                 </div>
               </div>
             </div>
