@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://mumbailuxuryapartments.co.in/aurum-q-park/sitemap.xml
+Sitemap: https://mahindramahalunge.co.in/sitemap.xml

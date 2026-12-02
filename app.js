@@ -1,5 +1,5 @@
 /* ===============================================================
-   AURUM Q PARK — JAVASCRIPT UI ENGINE
+   MAHINDRA RIVENZA MAHALUNGE — JAVASCRIPT UI ENGINE
 =============================================================== */
 
 // ── 1. Hero Concept 3: Horizontal Scroll/Swipe & Auto-Slide Engine ──
